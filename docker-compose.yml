@@ -1,3 +1,11 @@
 services:
   php:
     build: .
+    ports:
+    - "80:80"
+    - "443:443"
+    - "443:443/udp"
+    volumes:
+      ./symfony/:/app
+    environment:
+    - SERVER_NAME=localhost
