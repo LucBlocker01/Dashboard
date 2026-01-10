@@ -6,6 +6,6 @@ services:
     - "443:443"
     - "443:443/udp"
     volumes:
-      ./symfony/:/app
+    - ./symfony/:/app
     environment:
     - SERVER_NAME=localhost
